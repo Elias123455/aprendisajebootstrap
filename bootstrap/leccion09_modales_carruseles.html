@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 9 - Modales y Carruseles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="stilos.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="display-4 text-center mb-4">Lección 9: Modales y Carruseles</h1>
+
+        <div class="card mb-4">
+            <div class="card-header fs-4">Ventanas Modales (Modals) 팝</div>
+            <div class="card-body">
+                <p class="fs-5">
+                    Un modal es una ventana de diálogo emergente que requiere la atención del usuario. Se compone de dos partes: el botón que lo activa y la estructura del modal en sí. Lo más importante es que <strong>un modal se activa con un botón (el "trigger") que apunta al <code>id</code> del modal mediante los atributos <code>data-bs-toggle="modal"</code> y <code>data-bs-target="#miModal"</code>.</strong>
+                </p>
+
+                <h5 class="mt-4 text-center">Ejemplo de Modal</h5>
+                <div class="text-center p-3 border bg-light rounded">
+                    <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#ejemploModal">
+                      Lanzar Modal de demostración
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="ejemploModal" tabindex="-1" aria-labelledby="ejemploModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="ejemploModalLabel">Título del Modal</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Este es el cuerpo del modal. Aquí puedes poner texto, formularios, imágenes, lo que necesites.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Guardar Cambios</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header fs-4">Carruseles (Carousels) 🎠</div>
+            <div class="card-body">
+                <p class="fs-5">
+                    Un carrusel es un slideshow para mostrar una serie de imágenes o contenido. Lo más importante es que <strong>la estructura principal es un <code>div</code> con la clase <code>.carousel</code> y un <code>div</code> interno con <code>.carousel-inner</code> que contiene cada diapositiva (<code>.carousel-item</code>). Una de ellas debe tener la clase <code>.active</code> para ser la primera en mostrarse.</strong>
+                </p>
+
+                <h5 class="mt-4 text-center">Ejemplo de Carrusel</h5>
+                <div id="ejemploCarrusel" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#ejemploCarrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#ejemploCarrusel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#ejemploCarrusel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://placehold.co/800x400/0000FF/FFFFFF" class="d-block w-100" alt="Slide 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://placehold.co/800x400/008000/FFFFFF" class="d-block w-100" alt="Slide 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://placehold.co/800x400/FF0000/FFFFFF" class="d-block w-100" alt="Slide 3">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#ejemploCarrusel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#ejemploCarrusel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 9 - Galería de Interactivos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="stilos.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="display-4 text-center mb-4">Galería de Componentes Interactivos</h1>
+
+        <div class="card mb-4">
+            <div class="card-header fs-4">Ventanas Modales (Modals) 팝</div>
+            <div class="card-body text-center">
+                <p>Un modal es una ventana de diálogo que aparece sobre el contenido.</p>
+                <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#ejemploModal">
+                    Lanzar Modal de demostración
+                </button>
+            </div>
+        </div>
+        <div class="modal fade" id="ejemploModal"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h1 class="modal-title fs-5">Título del Modal</h1><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Este es el cuerpo del modal.</p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-primary">Guardar</button></div></div></div></div>
+
+        <div class="card">
+            <div class="card-header fs-4">Galería de Carruseles 🎠</div>
+            <div class="card-body">
+
+                <h5 class="mt-2">1. Carrusel con Desvanecimiento (Crossfade)</h5>
+                <p>Añade <code>.carousel-fade</code> para que las imágenes se desvanezcan en lugar de deslizarse.</p>
+                <div id="carruselFade" class="carousel slide carousel-fade mb-4">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active"><img src="https://placehold.co/800x400/6f42c1/FFFFFF" class="d-block w-100" alt="..."></div>
+                        <div class="carousel-item"><img src="https://placehold.co/800x400/d63384/FFFFFF" class="d-block w-100" alt="..."></div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselFade" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselFade" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+                </div>
+
+                <hr>
+
+                <h5 class="mt-4">2. Carrusel con Leyendas (Captions)</h5>
+                <p>Añade un <code>&lt;div class="carousel-caption"&gt;</code> dentro de cada <code>.carousel-item</code> para mostrar texto sobre la imagen.</p>
+                <div id="carruselCaptions" class="carousel slide mb-4">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://placehold.co/800x400/20c997/FFFFFF" class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Título de la Primera Diapositiva</h5>
+                                <p>Un texto descriptivo para esta imagen.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://placehold.co/800x400/fd7e14/FFFFFF" class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Título de la Segunda Diapositiva</h5>
+                                <p>Otra descripción diferente para esta otra imagen.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselCaptions" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselCaptions" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+                </div>
+                
+                <hr>
+
+                <h5 class="mt-4">3. Carrusel con Controles Oscuros</h5>
+                <p>Usa <code>.carousel-dark</code> para que los controles, indicadores y leyendas sean oscuros. Ideal para imágenes con fondo claro.</p>
+                <div id="carruselDark" class="carousel carousel-dark slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active"><img src="https://placehold.co/800x400/f8f9fa/343a40" class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block"><h5>Leyenda Oscura</h5></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

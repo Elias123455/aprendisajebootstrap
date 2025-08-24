@@ -1,0 +1,81 @@
+Solo agrégalo. **No borres el CSS anterior.**
+
+Los estilos anteriores son para los ejemplos de los contenedores y los nuevos son para los ejemplos de la rejilla. Necesitas ambos para que todos los ejemplos se vean bien.
+
+Aquí te dejo el código completo de tu archivo `stilos.css` con una nota indicando cuáles son los estilos nuevos.
+
+-----
+
+## Código CSS (Completo y Organizado)
+
+```css
+/* Estilos generales para el cuerpo del documento */
+body {
+    font-family: sans-serif;
+    padding-bottom: 100px;
+}
+
+/* Estilos para las lecciones de Contenedores */
+.ejemplo-container {
+    background-color: #e9ecef;
+    border: 2px dashed #0d6efd;
+    color: #000;
+    padding: 20px;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* ======================================= */
+/* NUEVOS ESTILOS PARA LA LECCIÓN 3: REJILLA */
+/* ======================================= */
+.ejemplo-fila {
+    background-color: #cfe2ff;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.ejemplo-col {
+    background-color: #d1e7dd;
+    border: 1px solid #0f5132;
+    padding: 10px;
+}
+```
+
+/* Estilos generales para el cuerpo del documento */
+body {
+    font-family: sans-serif;
+    padding-bottom: 100px;
+}
+
+/* Estilos para las lecciones de Contenedores */
+.ejemplo-container {
+    background-color: #e9ecef;
+    border: 2px dashed #0d6efd;
+    color: #000;
+    padding: 20px;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Estilos para la lección 3: Rejilla */
+.ejemplo-fila {
+    background-color: #cfe2ff;
+    margin-top: 15px;
+    padding: 10px;
+}
+.ejemplo-col {
+    background-color: #d1e7dd;
+    border: 1px solid #0f5132;
+    padding: 10px;
+}
+
+/* ============================================== */
+/* NUEVOS ESTILOS PARA LA LECCIÓN 4: IMÁGENES     */
+/* ============================================== */
+.ejemplo-imagen {
+    border: 3px solid #fd7e14; /* Borde naranja para destacar */
+}

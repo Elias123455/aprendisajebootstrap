@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 7 - Formularios</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="stilos.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="display-4 text-center mb-4">Lección 7: Formularios</h1>
+
+        <div class="card">
+            <div class="card-header fs-4">
+                Formularios 📝
+            </div>
+            <div class="card-body">
+                <p class="fs-5">
+                    Los formularios son esenciales para la interacción con el usuario. Bootstrap ofrece clases para estilizar todos los elementos de un formulario de manera limpia y responsiva. Lo más importante es que <strong><code>.form-control</code> es la clase principal para la mayoría de los campos de texto (<code>input</code>, <code>textarea</code>) y <code>.form-label</code> para las etiquetas.</strong>
+                </p>
+                <p class="fs-5">
+                    Los checkboxes y radios tienen una estructura especial para asegurar que la etiqueta y el campo estén bien alineados. Lo más importante es que <strong>los checkboxes y radios se estructuran usando un div contenedor con <code>.form-check</code>, y luego las clases <code>.form-check-input</code> y <code>.form-check-label</code>.</strong>
+                </p>
+
+                <h3 class="mt-5">Ejemplo de Formulario de Contacto</h3>
+                <form class="p-3 border bg-light rounded">
+                    <div class="mb-3">
+                        <label for="exampleInputEmail1" class="form-label">Dirección de Email</label>
+                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <div id="emailHelp" class="form-text">Nunca compartiremos tu email con nadie.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="asuntoSelect" class="form-label">Asunto</label>
+                        <select class="form-select" id="asuntoSelect">
+                            <option selected>Elige una opción...</option>
+                            <option value="1">Soporte Técnico</option>
+                            <option value="2">Ventas</option>
+                            <option value="3">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensajeTextarea" class="form-label">Tu Mensaje</label>
+                        <textarea class="form-control" id="mensajeTextarea" rows="3"></textarea>
+                    </div>
+
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">Suscribirme al boletín</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Enviar</button>
+                </form>
+                </div>
+        </div>
+    </div>
+
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 7 - Galería de Formularios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="stilos.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="display-4 text-center mb-4">Galería de Formularios</h1>
+
+        <div class="card mb-4">
+            <div class="card-header fs-4">Formulario Básico</div>
+            <div class="card-body">
+                <form><div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control"></div><div class="mb-3"><label class="form-label">Mensaje</label><textarea class="form-control" rows="3"></textarea></div><div class="mb-3 form-check"><input type="checkbox" class="form-check-input"><label class="form-check-label">Suscribirme</label></div><button type="submit" class="btn btn-primary">Enviar</button></form>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header fs-4">Validación de Formularios</div>
+            <div class="card-body">
+                <p>Puedes dar feedback al usuario sobre si los datos son correctos o no con las clases <code>.is-valid</code> o <code>.is-invalid</code>.</p>
+                <form class="row g-3">
+                    <div class="col-md-6">
+                        <label for="validationSuccess" class="form-label">Campo Válido</label>
+                        <input type="text" class="form-control is-valid" id="validationSuccess" value="¡Correcto!" required>
+                        <div class="valid-feedback">¡Se ve bien!</div>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="validationError" class="form-label">Campo Inválido</label>
+                        <input type="text" class="form-control is-invalid" id="validationError" required>
+                        <div class="invalid-feedback">Por favor, completa este campo.</div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header fs-4">Layout Avanzado</div>
+            <div class="card-body">
+                <h5 class="card-title">Formulario con Rejilla (Grid)</h5>
+                <p>Usa <code>.row</code> y <code>.col</code> para poner campos uno al lado del otro.</p>
+                <div class="row mb-4">
+                    <div class="col"><input type="text" class="form-control" placeholder="Nombre" aria-label="First name"></div>
+                    <div class="col"><input type="text" class="form-control" placeholder="Apellido" aria-label="Last name"></div>
+                </div>
+
+                <h5 class="card-title">Grupos de Inputs (Input Groups)</h5>
+                <p>Añade texto o botones justo al lado de un campo de texto.</p>
+                <div class="input-group mb-3">
+                    <span class="input-group-text">@</span>
+                    <input type="text" class="form-control" placeholder="Nombre de usuario">
+                </div>
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="URL del cupón">
+                    <button class="btn btn-outline-secondary" type="button">Canjear</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-4">
+            <div class="card-header fs-4">Controles Adicionales</div>
+            <div class="card-body">
+                <h5 class="card-title">Etiquetas Flotantes (Floating Labels)</h5>
+                <p>Un efecto moderno donde la etiqueta "flota" sobre el campo cuando se activa.</p>
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                    <label for="floatingInput">Email (etiqueta flotante)</label>
+                </div>
+
+                <h5 class="card-title mt-4">Selector de Rango (Range)</h5>
+                <label for="customRange1" class="form-label">Selector de rango</label>
+                <input type="range" class="form-range" id="customRange1">
+            </div>
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
